@@ -1,0 +1,14 @@
+
+import pandas as pd
+
+url = "https://raw.githubusercontent.com/datasets/population/master/data/population.csv"
+
+df = pd.read_csv(url)
+
+print("Dataset Shape:", df.shape)
+print("\nData Types:")
+print(df.dtypes)
+print("\nFirst 10 Rows:")
+print(df.head(10))
+print("\nSummary Statistics:")
+print(df.describe())
